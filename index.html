@@ -35,11 +35,14 @@ footer{padding:24px 0;color:#6d5559}img.preview{max-width:100%;border-radius:14p
  <div id="result" aria-live="polite"></div></article>
  <article class="card"><h2 data-en="Season and soil tips" data-bn="মৌসুম ও মাটির টিপস">Season and soil tips</h2>
  <label for="season" data-en="Season" data-bn="মৌসুম">Season</label>
- <select id="season"><option value="boro">Boro (dry)</option><option value="aman">Aman (monsoon)</option><option value="rabi">Rabi (winter)</option></select>
+ <select id="season"><option value="boro" data-en="Boro (dry)" data-bn="বোরো (শুষ্ক মৌসুম)">Boro (dry)</option><option value="aman" data-en="Aman (monsoon)" data-bn="আমন (বর্ষা)">Aman (monsoon)</option><option value="rabi" data-en="Rabi (winter)" data-bn="রবি (শীত)">Rabi (winter)</option></select>
  <p><button id="tipsBtn" type="button" data-en="Show tips" data-bn="টিপস দেখাও">Show tips</button></p>
  <div id="tips" aria-live="polite"></div>
  <p class="warn" data-en="Fertiliser caution: more is not better. Use the dose from your soil test or agriculture officer, and keep chemicals away from children, animals and drinking water." data-bn="সার সতর্কতা: বেশি মানেই ভালো নয়। মাটি পরীক্ষা বা কৃষি অফিসারের মাত্রা ব্যবহার করো, রাসায়নিক শিশু, পশু ও পানির থেকে দূরে রাখো।">Fertiliser caution.</p></article>
+ <article class="card"><h2 data-en="Crop calendar quick view" data-bn="ফসলের ক্যালেন্ডার এক নজরে">Crop calendar quick view</h2>
+ <div id="calendar"></div>
+ <p class="warn" data-en="Typical months for Bangladesh only. Exact timing varies by variety and district, so confirm with your local agriculture officer before sowing." data-bn="এগুলো বাংলাদেশের সাধারণ মাস মাত্র। জাত ও জেলা অনুযায়ী সময় বদলায়, তাই বপনের আগে স্থানীয় কৃষি অফিসারের কাছে নিশ্চিত হয়ে নাও।">Typical months only; confirm with your agriculture officer.</p></article>
 </section></main>
-<footer class="wrap">Built by Abu Sufian · Free · Works offline after first load · No account, no tracking.</footer>
+<footer class="wrap" data-en="Built by Abu Sufian · Free · Works offline after first load · No account, no tracking." data-bn="তৈরি করেছেন আবু সুফিয়ান · ফ্রি · প্রথমবার খোলার পর অফলাইনে চলে · অ্যাকাউন্ট নেই, ট্র্যাকিং নেই।">Built by Abu Sufian · Free · Works offline after first load · No account, no tracking.</footer>
 <script src="app.js"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
 </body></html>

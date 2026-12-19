@@ -7,8 +7,9 @@ A free, offline-first farmer assistant for Bangladesh, in Bangla and English. An
 - Clear safeguards: this is not a diagnosis, consult your agriculture officer
 - Urgency levels with practical next steps
 - Soil, water and season tips for Boro, Aman and Rabi
+- Crop calendar quick view: typical seedbed/sowing and harvest months for Boro, Aman and Rabi, with a "now" marker for the current month (timing varies by variety and district — confirm with your agriculture officer)
 - Fertiliser and chemical safety caution
-- Bangla/English toggle; PWA, offline after first load
+- Bangla/English toggle covering the full page, including triage notes, actions, safeguards and tips; PWA, offline after first load
 
 ## Run locally
 

@@ -12,5 +12,7 @@
       "type": "image/svg+xml",
       "purpose": "any"
     }
-  ]
+  ],
+  "lang": "en",
+  "description": "Careful Bangla/English farmer assistant for Bangladesh: crop triage with safeguards, season tips and a crop calendar. Offline-first, no tracking."
 }
