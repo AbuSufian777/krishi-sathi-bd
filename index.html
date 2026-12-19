@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="theme-color" content="#d7263d"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krishi Sathi BD</title><meta name="description" content="A careful farmer assistant for Bangladesh: crop problem triage with clear safeguards, plus soil, water and season tips. Bangla and English, offline-first."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff5f5;color:#241114}
+header{background:linear-gradient(135deg,#8f0f22,#d7263d);color:#fff;padding:28px 18px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+h1{margin:0 0 6px;font-size:clamp(28px,6vw,44px)} .sub{opacity:.92;max-width:720px;line-height:1.5}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button,select,input,textarea{font:inherit;border-radius:12px;border:1px solid #e5b7bc;padding:11px 13px;background:#fff;color:#241114}
+button{background:#d7263d;color:#fff;border:0;cursor:pointer;font-weight:650}button.ghost{background:#fff;color:#a31226;border:1px solid #fff}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #ffb3ba;outline-offset:2px}
+main{padding:22px 0 44px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #f0d2d5;border-radius:18px;padding:18px;box-shadow:0 8px 24px rgba(143,15,34,.07)}
+.card h2,.card h3{margin-top:0;color:#8f0f22}label{display:block;font-weight:650;margin:12px 0 6px}
+input,select,textarea{width:100%}textarea{min-height:86px;resize:vertical}
+.pill{display:inline-block;background:#ffe3e6;color:#8f0f22;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;margin:2px}
+.muted{color:#6d5559;line-height:1.55}.warn{background:#fff7e6;border:1px solid #f2d492;border-radius:14px;padding:13px;line-height:1.55}
+.item{border-top:1px solid #f3dde0;padding:12px 0}.item:first-child{border-top:0}
+footer{padding:24px 0;color:#6d5559}img.preview{max-width:100%;border-radius:14px;margin-top:10px}
+@media(max-width:560px){header{padding:22px 14px}.card{padding:15px}}
+</style></head><body>
+<header><div class="wrap"><h1>Krishi Sathi BD</h1><p class="sub" id="subtitle">A careful farmer assistant for Bangladesh: crop problem triage with clear safeguards, plus soil, water and season tips. Bangla and English, offline-first.</p>
+<div class="bar"><button class="ghost" id="langBtn" type="button">বাংলা / English</button></div></div></header>
+<main class="wrap">
+<section class="grid">
+ <article class="card"><h2 data-en="Crop problem triage" data-bn="ফসলের সমস্যা যাচাই">Crop problem triage</h2>
+ <p class="warn" data-en="This is not a diagnosis. It only helps you describe the problem before talking to your local agriculture officer or Krishi office. Do not spray medicine based on this page alone." data-bn="এটি রোগ নির্ণয় নয়। স্থানীয় কৃষি অফিসারের সঙ্গে কথা বলার আগে সমস্যা বুঝতে সাহায্য করে মাত্র। শুধু এই পেজ দেখে ওষুধ ছিটিও না।">This is not a diagnosis.</p>
+ <label for="crop" data-en="Crop" data-bn="ফসল">Crop</label>
+ <select id="crop"><option value="rice">Rice / ধান</option><option value="vegetable">Vegetable / সবজি</option><option value="fruit">Fruit / ফল</option><option value="poultry">Poultry / মুরগি</option></select>
+ <label><input type="checkbox" id="spots" style="width:auto"> <span data-en="Spots or holes on leaves" data-bn="পাতায় দাগ বা ছিদ্র">Spots or holes on leaves</span></label>
+ <label><input type="checkbox" id="yellow" style="width:auto"> <span data-en="Leaves turning yellow" data-bn="পাতা হলুদ হচ্ছে">Leaves turning yellow</span></label>
+ <label><input type="checkbox" id="insects" style="width:auto"> <span data-en="Insects visible" data-bn="পোকা দেখা যাচ্ছে">Insects visible</span></label>
+ <label><input type="checkbox" id="spread" style="width:auto"> <span data-en="Spreading fast to other plants" data-bn="দ্রুত অন্য গাছে ছড়াচ্ছে">Spreading fast</span></label>
+ <p><button id="triageBtn" type="button" data-en="Get guidance" data-bn="পরামর্শ দেখাও">Get guidance</button></p>
+ <div id="result" aria-live="polite"></div></article>
+ <article class="card"><h2 data-en="Season and soil tips" data-bn="মৌসুম ও মাটির টিপস">Season and soil tips</h2>
+ <label for="season" data-en="Season" data-bn="মৌসুম">Season</label>
+ <select id="season"><option value="boro">Boro (dry)</option><option value="aman">Aman (monsoon)</option><option value="rabi">Rabi (winter)</option></select>
+ <p><button id="tipsBtn" type="button" data-en="Show tips" data-bn="টিপস দেখাও">Show tips</button></p>
+ <div id="tips" aria-live="polite"></div>
+ <p class="warn" data-en="Fertiliser caution: more is not better. Use the dose from your soil test or agriculture officer, and keep chemicals away from children, animals and drinking water." data-bn="সার সতর্কতা: বেশি মানেই ভালো নয়। মাটি পরীক্ষা বা কৃষি অফিসারের মাত্রা ব্যবহার করো, রাসায়নিক শিশু, পশু ও পানির থেকে দূরে রাখো।">Fertiliser caution.</p></article>
+</section></main>
+<footer class="wrap">Built by Abu Sufian · Free · Works offline after first load · No account, no tracking.</footer>
+<script src="app.js"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
+</body></html>
